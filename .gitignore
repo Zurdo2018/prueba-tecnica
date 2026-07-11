@@ -1,0 +1,14 @@
+# Dependencias
+/backend/vendor/
+/frontend/node_modules/
+
+# Entorno
+/backend/.env
+.env.local
+
+# Builds
+/frontend/dist/
+/frontend/build/
+
+# Sistema
+.DS_Store
